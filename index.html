@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projek STEAM - Solusi Pencegahan Banjir</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Hiasan cahaya latar belakang (biar efek kacanya kelihatan jelas) -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- Navbar Glass -->
+  <nav class="glass-nav">
+    <div class="logo">HYDRO<span>GUARD</span></div>
+    <ul class="nav-links">
+      <li><a href="#masalah">Latar Belakang</a></li>
+      <li><a href="#solusi">Purwarupa</a></li>
+      <li><a href="#steam">Elemen STEAM</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="glass-card hero-box">
+      <span class="badge">Projek STEAM 2026</span>
+      <h1>Inovasi Mitigasi & Peringatan Dini Banjir</h1>
+      <p>Mengubah ancaman genangan dan luapan air menjadi sistem pemantauan cerdas berbasis sains dan rekayasa.</p>
+      <a href="#masalah" class="btn-glass">Lihat Simulasi & Projek ↓</a>
+    </div>
+  </header>
+
+  <!-- Bagian 1: Animasi Banjir & Penjelasan Masalah -->
+  <section id="masalah" class="container">
+    <h2 class="section-title">Mengapa Projek Ini Dibuat?</h2>
+    <div class="grid-2">
+      <!-- Slot Video/GIF Animasi Canva -->
+      <div class="glass-card media-box">
+        <!-- Ganti src di bawah dengan file video/gambar Canva kalian nanti -->
+        <div class="placeholder-media">
+          <p>🌊 Tempat Video / GIF Animasi Banjir (dari Canva)</p>
+          <small>Ganti bagian ini dengan tag &lt;video&gt; atau &lt;img&gt;</small>
+        </div>
+        <!-- Contoh kalau sudah ada videonya, hapus div di atas dan aktifkan baris ini:
+        <video src="assets/animasi-banjir.mp4" autoplay loop muted playsinline></video>
+        -->
+      </div>
+
+      <!-- Penjelasan Penyebab -->
+      <div class="glass-card text-box">
+        <h3>Masalah Luapan Air & Banjir</h3>
+        <p>Curah hujan tinggi yang disertai penyumbatan saluran air sering menyebabkan kenaikan debit air secara tiba-tiba.</p>
+        <ul class="list-clean">
+          <li>💧 <strong>Keterlambatan deteksi:</strong> Warga sering terlambat menyadari kenaikan air.</li>
+          <li>🚧 <strong>Drainase terhambat:</strong> Sampah menyumbat aliran menuju pembuangan utama.</li>
+          <li>⚠️ <strong>Risiko kerusakan:</strong> Dampak langsung pada pemukiman dan fasilitas umum.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian 2: Purwarupa / Gambar 3D Projek -->
+  <section id="solusi" class="container">
+    <h2 class="section-title">Purwarupa Projek Kami</h2>
+    <div class="glass-card showcase-box">
+      <div class="placeholder-media tall">
+        <p>🛠️ Tempat Gambar 3D / Desain Projek Kalian</p>
+        <small>Masukkan hasil export gambar/3D di sini</small>
+      </div>
+      <div class="showcase-desc">
+        <h3>Cara Kerja Sistem</h3>
+        <p>Jelaskan secara singkat bagaimana alat atau maket kalian bekerja saat ketinggian air mulai melewati batas aman hingga memberikan respons/solusi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian 3: Kartu Interaktif Elemen STEAM (Glass Hover) -->
+  <section id="steam" class="container">
+    <h2 class="section-title">Penerapan Konsep STEAM</h2>
+    <div class="grid-steam">
+      <div class="glass-card steam-item">
+        <h3>S — Science</h3>
+        <p>Mempelajari tekanan hidrostatis, debit aliran air, dan curah hujan.</p>
+      </div>
+      <div class="glass-card steam-item">
+        <h3>T — Technology</h3>
+        <p>Pemanfaatan sensor ketinggian air / sistem peringatan berbasis web.</p>
+      </div>
+      <div class="glass-card steam-item">
+        <h3>E — Engineering</h3>
+        <p>Perancangan struktur saluran, pintu air, dan tata letak purwarupa.</p>
+      </div>
+      <div class="glass-card steam-item">
+        <h3>A — Arts</h3>
+        <p>Desain estetika maket, visualisasi 3D, dan antarmuka informasi.</p>
+      </div>
+      <div class="glass-card steam-item">
+        <h3>M — Mathematics</h3>
+        <p>Perhitungan volume tampungan, kecepatan kenaikan air, dan skala model.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Animasi Gelombang Air di Bagian Bawah -->
+  <div class="wave-container">
+    <svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none">
+      <defs>
+        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+      </defs>
+      <g class="parallax">
+        <use href="#gentle-wave" x="48" y="0" fill="rgba(56, 189, 248, 0.3)" />
+        <use href="#gentle-wave" x="48" y="3" fill="rgba(14, 165, 233, 0.5)" />
+        <use href="#gentle-wave" x="48" y="7" fill="rgba(2, 132, 199, 0.8)" />
+      </g>
+    </svg>
+  </div>
+
+</body>
+</html>
