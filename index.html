@@ -3,186 +3,312 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projek STEAM - Solusi Pencegahan Banjir</title>
+  <title>Neuro Cistern — Petualangan Air Jadi Subur!</title>
   <link rel="stylesheet" href="assets/css/style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Hiasan cahaya latar belakang (biar efek kacanya kelihatan jelas) -->
-  <div class="blob blob-1"></div>
-  <div class="blob blob-2"></div>
+  <!-- Hiasan Gelembung & Cahaya Ceria di Latar -->
+  <div class="play-blob blob-blue"></div>
+  <div class="play-blob blob-mint"></div>
+  <div class="play-blob blob-sun"></div>
 
-  <!-- Navbar Glass -->
+  <!-- Navbar Glassmorphism (Rapi di Desktop & HP) -->
   <nav class="glass-nav">
-    <div class="logo">NEURO<span>CISTERN</span></div>
+    <a href="#hero" class="logo">
+      <span class="logo-dot"></span>
+      NEURO<span>CISTERN</span>
+    </a>
     <ul class="nav-links">
-      <li><a href="#masalah">Latar Belakang </a></li>
+      <li><a href="#latar-belakang">Latar Belakang</a></li>
       <li><a href="#pengenalan">Pengenalan</a></li>
-      <li><a href="#solusi">Purwarupa</a></li>
-      <li><a href="#tahapan">Tahapan Implementasi</a></li>
-      <li><a href="#dampak dan manfaat">Dampak dan Manfaat</a></li>
-      <li><a href="#steam">Elemen STEAM</a></li>
+      <li><a href="#purwarupa">Purwarupa</a></li>
+      <li><a href="#tahapan">Tahapan</a></li>
+      <li><a href="#dampak">Dampak &amp; Manfaat</a></li>
+      <li><a href="#steam">S·T·E·A·M</a></li>
     </ul>
   </nav>
 
-  <!-- Hero Section: 100% Animasi Kode (Hujan -> Banjir Naik -> Saluran Bawah Tanah) -->
-  <header class="hero">
-
-    <!-- Latar Belakang Animasi Full-Screen Murni Kode -->
-      <div class="hero-bg-scene">
-  <video class="hero-bg-video" autoplay loop muted playsinline>
-    <source src="assets/video/animasi-neuro-cistern.mp4" type="video/mp4">
-  </video>
-      <div class="hero-overlay"></div>
+  <!-- HERO SECTION: Video Latar + Judul & Hiasan Anti-Nabrak -->
+  <header id="hero" class="hero">
+    <div class="hero-video-wrap">
+      <!-- Ganti nama file di bawah sesuai video yang ada di folder assets/video/ -->
+      <video class="hero-video" autoplay loop muted playsinline>
+        <source src="assets/video/animasi-banjir.mp4" type="video/mp4">
+      </video>
+      <div class="hero-tint"></div>
     </div>
 
-    <!-- Lapisan Gelap Tipis Supaya Teks Judul Tetap Tajam -->
-      <div class="hero-overlay"></div>
-    </div>
+    <!-- Hiasan Sudut Ringan (Nggak Menutupi Tengah Video / Judul) -->
+    <div class="hero-corner-tag top-left">🌧️ Hujan Datang</div>
+    <div class="hero-corner-tag top-right">🌱 Tanah Tersenyum</div>
 
-    <!-- Konten Judul Utama (Glassmorphism di Atas Animasi) -->
-    <div class="glass-card hero-box">
-      <span class="badge">PROJEK STEAM 2026</span>
+    <!-- Kartu Judul Utama Glassmorphism -->
+    <div class="glass-card glass-hover hero-card">
+      <span class="fun-pill">✨ Projek STEAM • Sahabat Tanah &amp; Alam</span>
       <h1>Neuro Cistern</h1>
-      <p>Menyimpan air di bawah tanah, mengembalikannya ke alam—menghidupkan tanah, rumput, dan ekosistem di sekitarnya.</p>
-      <a href="#masalah" class="btn-glass">Explore Further</a>
+      <p class="hero-sub">
+        Menyimpan air di bawah tanah lalu menyalurkannya kembali ke alam—biar tanah subur, rumput segar, dan hewan sekitar ikut senang!
+      </p>
+      <div class="hero-actions">
+        <a href="#pengenalan" class="btn-play">Yuk Kenalan! 🚀</a>
+        <a href="#tahapan" class="btn-ghost-glass">Lihat Alur Airnya ↓</a>
+      </div>
+    </div>
+
+    <!-- Efek Ombak Banjir Ceria di Batas Bawah Hero -->
+    <div class="hero-flood-strip" aria-hidden="true">
+      <svg class="flood-svg" viewBox="0 24 150 28" preserveAspectRatio="none">
+        <defs>
+          <path id="fun-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="flood-layer flood-back">
+          <use href="#fun-wave" x="48" y="0" fill="rgba(125, 211, 252, 0.35)" />
+        </g>
+        <g class="flood-layer flood-mid">
+          <use href="#fun-wave" x="48" y="3" fill="rgba(56, 189, 248, 0.55)" />
+        </g>
+        <g class="flood-layer flood-front">
+          <use href="#fun-wave" x="48" y="7" fill="rgba(14, 165, 233, 0.85)" />
+        </g>
+      </svg>
     </div>
   </header>
 
-  <!-- Bagian 1: Animasi Banjir & Penjelasan Masalah -->
-  <section id="masalah" class="container">
-    <h2 class="section-title">Mengapa Projek Ini Dibuat?</h2>
-    <div class="grid-2">
-      <!-- Slot Video/GIF Animasi Canva -->
-      <div class="glass-card media-box">
-        <!-- Ganti src di bawah dengan file video/gambar Canva kalian nanti -->
-        <div class="placeholder-media">
-          <p>🌊 Tempat Video / GIF Animasi Banjir (dari Canva)</p>
-          <small>Ganti bagian ini dengan tag &lt;video&gt; atau &lt;img&gt;</small>
+  <main class="page-wrap">
+
+    <!-- 1. LATAR BELAKANG (Masalah Projek Kita) -->
+    <section id="latar-belakang" class="section-block">
+      <div class="section-head">
+        <span class="tag-chip chip-coral">01 • LATAR BELAKANG</span>
+        <h2>Kenapa Kita Bikin Projek Ini?</h2>
+        <p>Cerita seru dari masalah air berlebih saat hujan sampai kebutuhan tanah dan alam di sekitar kita.</p>
+      </div>
+
+      <div class="grid-two">
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-coral">🌊</div>
+          <h3>Air Melimpah, Tapi Cepat Hilang</h3>
+          <p>Saat hujan deras atau banjir menggenang, air datang ramai-ramai dalam waktu singkat tapi sering terbuang begitu saja tanpa sempat memberi manfaat jangka panjang buat tanah.</p>
         </div>
-        <!-- Contoh kalau sudah ada videonya, hapus div di atas dan aktifkan baris ini:
-        <video src="assets/animasi-banjir.mp4" autoplay loop muted playsinline></video>
-        -->
+
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-sun">🌿</div>
+          <h3>Tanah &amp; Makhluk Sekitar Butuh Air</h3>
+          <p>Di sisi lain, tanah, rumput, tanaman, dan hewan kecil di sekitar butuh pasokan air yang terjaga supaya tetap subur, sejuk, dan nyaman buat ditinggali.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PENGENALAN (Pengenalan Projek Kita) -->
+    <section id="pengenalan" class="section-block">
+      <div class="section-head">
+        <span class="tag-chip chip-mint">02 • PENGENALAN</span>
+        <h2>Kenalan Sama Neuro Cistern!</h2>
+        <p>Ruang simpan bawah tanah yang bekerja kayak jaringan saraf—menjaga air lalu mengembalikannya ke alam.</p>
       </div>
 
-      <!-- Penjelasan Penyebab -->
-      <div class="glass-card text-box">
-        <h3>Masalah Luapan Air & Banjir</h3>
-        <p>Curah hujan tinggi yang disertai penyumbatan saluran air sering menyebabkan kenaikan debit air secara tiba-tiba.</p>
-        <ul class="list-clean">
-          <li>💧 <strong>Keterlambatan deteksi:</strong> Warga sering terlambat menyadari kenaikan air.</li>
-          <li>🚧 <strong>Drainase terhambat:</strong> Sampah menyumbat aliran menuju pembuangan utama.</li>
-          <li>⚠️ <strong>Risiko kerusakan:</strong> Dampak langsung pada pemukiman dan fasilitas umum.</li>
-        </ul>
+      <div class="glass-card glass-hover intro-spotlight">
+        <div class="intro-badge-row">
+          <span class="mini-pill">💧 Penyimpanan Bawah Tanah</span>
+          <span class="mini-pill">🌱 Menyuburkan Tanah</span>
+          <span class="mini-pill">🐞 Ramah Ekosistem</span>
+        </div>
+        <h3>Apa Itu Neuro Cistern?</h3>
+        <p>
+          <strong>Neuro Cistern</strong> adalah konsep sistem penyimpanan air di bawah tanah yang dirancang untuk menampung kelebihan air saat terjadi luapan/banjir, lalu menyalurkannya kembali ke tanah dan ekosistem di sekitarnya. Tujuan utamanya bukan sekadar menyaring, melainkan <strong>mengembalikan air ke alam</strong> agar tanah makin subur serta rumput dan hewan di sekitarnya ikut terbantu.
+        </p>
       </div>
+    </section>
+
+    <!-- 3. PURWARUPA (Komponen dan Hasil Projek Kita) -->
+    <section id="purwarupa" class="section-block">
+      <div class="section-head">
+        <span class="tag-chip chip-sky">03 • PURWARUPA</span>
+        <h2>Komponen &amp; Hasil Projek Kita</h2>
+        <p>Bagian-bagian utama yang bikin Neuro Cistern bisa menyimpan dan menyalurkan air dengan rapi.</p>
+      </div>
+
+      <div class="grid-three">
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-sky">📥</div>
+          <h3>Jalur Masuk Air</h3>
+          <p>Mengarahkan kelebihan air dari permukaan/genangan supaya masuk ke ruang simpan bawah tanah dengan tertib.</p>
+        </div>
+
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-mint">🏺</div>
+          <h3>Ruang Simpan Bawah Tanah</h3>
+          <p>Menyimpan cadangan air di dalam tanah agar tidak langsung hilang percuma saat debit air sedang tinggi.</p>
+        </div>
+
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-sun">🌼</div>
+          <h3>Jalur Balik ke Tanah &amp; Alam</h3>
+          <p>Menyalurkan air kembali ke tanah di sekitarnya sehingga kelembapan tanah, rumput, dan hewan sekitar tetap terjaga.</p>
+        </div>
+      </div>
+
+      <div class="glass-card glass-hover prototype-preview">
+        <span class="mini-pill">🛠️ Hasil Purwarupa</span>
+        <img src="assets/image/prototype.jpg.jpeg" alt="Foto Purwarupa Neuro Cistern" class="prototype-img">
+        <p>Model ruang penyimpanan bawah tanah dan jalur aliran air menuju tanah serta lingkungan sekitar.</p>
+      </div>
+
+    <!-- 4. TAHAPAN IMPLEMENTASI (Proses dari Awal Banjir Sampai Bermanfaat untuk Tumbuhan) -->
+    <section id="tahapan" class="section-block">
+      <div class="section-head">
+        <span class="tag-chip chip-mint">04 • TAHAPAN IMPLEMENTASI</span>
+        <h2>Dari Banjir Datang Sampai Tumbuhan Segar!</h2>
+        <p>Ikuti perjalanan air langkah demi langkah dari genangan sampai menyegarkan tumbuhan.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="glass-card glass-hover step-card">
+          <div class="step-num">1</div>
+          <h3>Banjir / Air Berlebih Muncul</h3>
+          <p>Hujan deras memicu genangan atau luapan air di permukaan sekitar.</p>
+        </div>
+
+        <div class="glass-card glass-hover step-card">
+          <div class="step-num">2</div>
+          <h3>Air Masuk ke Saluran</h3>
+          <p>Air berlebih dialirkan masuk menuju sistem penyimpanan bawah tanah.</p>
+        </div>
+
+        <div class="glass-card glass-hover step-card">
+          <div class="step-num">3</div>
+          <h3>Disimpan di Bawah Tanah</h3>
+          <p>Air ditampung di ruang bawah tanah Neuro Cistern sebagai cadangan saat musim kemarau tiba.</p>
+        </div>
+
+        <div class="glass-card glass-hover step-card">
+          <div class="step-num">4</div>
+          <h3>Disalurkan ke Tanah</h3>
+          <p>Air dialirkan kembali ke lapisan tanah di sekitar secara bertahap.</p>
+        </div>
+
+        <div class="glass-card glass-hover step-card">
+          <div class="step-num">5</div>
+          <h3>Tumbuhan &amp; Alam Bermanfaat</h3>
+          <p>Akar tanaman, rumput, dan kehidupan di sekitar tanah menyerap air sehingga tumbuh subur.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DAMPAK DAN MANFAAT -->
+    <section id="dampak" class="section-block">
+      <div class="section-head">
+        <span class="tag-chip chip-sun">05 • DAMPAK &amp; MANFAAT</span>
+        <h2>Apa Untungnya Buat Alam &amp; Sekitar?</h2>
+        <p>Manfaat nyata yang dirasakan tanah, tumbuhan, dan makhluk hidup di sekitarnya.</p>
+      </div>
+
+      <div class="grid-three">
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-mint">🌱</div>
+          <h3>Tanah Lebih Subur</h3>
+          <p>Kelembapan tanah lebih terjaga sehingga tanah tidak gersang dan lebih mendukung pertumbuhan.</p>
+        </div>
+
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-sun">🌾</div>
+          <h3>Rumput &amp; Tanaman Segar</h3>
+          <p>Tumbuhan di sekitar mendapatkan pasokan air yang membantu mereka tetap hijau dan tumbuh baik.</p>
+        </div>
+
+        <div class="glass-card glass-hover fun-card">
+          <div class="icon-bubble bubble-coral">🦋</div>
+          <h3>Ekosistem Sekitar Hidup</h3>
+          <p>Hewan-hewan kecil dan lingkungan sekitar ikut diuntungkan karena alam tetap seimbang dan hidup.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELEMEN STEAM: Masing-Masing Huruf Punya Section / Kartu Sendiri -->
+    <section id="steam" class="section-block">
+      <div class="section-head">
+        <span class="tag-chip chip-sky">✨ ELEMEN STEAM</span>
+        <h2>Setiap Huruf di Projek Kita!</h2>
+        <p>Klik atau arahkan kursor ke tiap huruf S, T, E, A, dan M untuk melihat perannya.</p>
+      </div>
+
+      <div class="steam-sections-list">
+        <article id="steam-s" class="glass-card glass-hover steam-row">
+          <div class="steam-letter letter-s">S</div>
+          <div class="steam-content">
+            <h3>Science — Sains Air &amp; Tanah</h3>
+            <p>Memahami bagaimana air mengalir, meresap ke tanah, dan membantu kesuburan serta kehidupan ekosistem.</p>
+          </div>
+        </article>
+
+        <article id="steam-t" class="glass-card glass-hover steam-row">
+          <div class="steam-letter letter-t">T</div>
+          <div class="steam-content">
+            <h3>Technology — Teknologi Aliran &amp; Visual</h3>
+            <p>Memanfaatkan pengaturan jalur aliran air serta media presentasi/animasi interaktif untuk menjelaskan ide.</p>
+          </div>
+        </article>
+
+        <article id="steam-e" class="glass-card glass-hover steam-row">
+          <div class="steam-letter letter-e">E</div>
+          <div class="steam-content">
+            <h3>Engineering — Rancang Bangun Sistem</h3>
+            <p>Merancang bentuk ruang penyimpanan bawah tanah, saluran masuk, dan jalur penyaluran kembali ke tanah.</p>
+          </div>
+        </article>
+
+        <article id="steam-a" class="glass-card glass-hover steam-row">
+          <div class="steam-letter letter-a">A</div>
+          <div class="steam-content">
+            <h3>Arts — Animasi &amp; Desain Ceria</h3>
+            <p>Menyajikan cerita projek dengan visual yang ramah, penuh warna, dan efek kaca yang enak dilihat.</p>
+          </div>
+        </article>
+
+        <article id="steam-m" class="glass-card glass-hover steam-row">
+          <div class="steam-letter letter-m">M</div>
+          <div class="steam-content">
+            <h3>Mathematics — Ukuran &amp; Kapasitas</h3>
+            <p>Mengukur kapasitas tampungan, perbandingan ukuran model, dan perkiraan distribusi air ke tanah.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Efek Ombak Banjir Ceria di Bagian Bawah Halaman -->
+  <footer class="fun-footer">
+    <div class="footer-flood-strip" aria-hidden="true">
+      <svg class="flood-svg" viewBox="0 24 150 28" preserveAspectRatio="none">
+        <g class="flood-layer flood-mid">
+          <use href="#fun-wave" x="48" y="2" fill="rgba(56, 189, 248, 0.45)" />
+        </g>
+        <g class="flood-layer flood-front">
+          <use href="#fun-wave" x="48" y="6" fill="rgba(2, 132, 199, 0.85)" />
+        </g>
+      </svg>
     </div>
-  </section>
-
-  <!-- Bagian 2: Purwarupa / Gambar 3D Projek -->
-  <section id="solusi" class="container">
-    <h2 class="section-title">Purwarupa Projek Kami</h2>
-    <div class="glass-card showcase-box">
-      <div class="placeholder-media tall">
-        <p>🛠️ Tempat Gambar 3D / Desain Projek Kalian</p>
-        <small>Masukkan hasil export gambar/3D di sini</small>
-      </div>
-      <div class="showcase-desc">
-        <h3>Cara Kerja Sistem</h3>
-        <p>Jelaskan secara singkat bagaimana alat atau maket kalian bekerja saat ketinggian air mulai melewati batas aman hingga memberikan respons/solusi.</p>
-      </div>
+    <div class="glass-card glass-hover footer-box">
+      <p>💧 <strong>Neuro Cistern</strong> • Dari luapan air, kembali menyuburkan tanah &amp; alam sekitar 🌱</p>
     </div>
-  </section>
+  </footer>
 
-  <!-- Bagian 3: Kartu Interaktif Elemen STEAM (Glass Hover) -->
-  <section id="steam" class="container">
-    <h2 class="section-title">Penerapan Konsep STEAM</h2>
-    <div class="grid-steam">
-      <div class="glass-card steam-item">
-        <h3>S — Science</h3>
-        <p>Mempelajari tekanan hidrostatis, debit aliran air, dan curah hujan.</p>
-      </div>
-      <div class="glass-card steam-item">
-        <h3>T — Technology</h3>
-        <p>Pemanfaatan sensor ketinggian air / sistem peringatan berbasis web.</p>
-      </div>
-      <div class="glass-card steam-item">
-        <h3>E — Engineering</h3>
-        <p>Perancangan struktur saluran, pintu air, dan tata letak purwarupa.</p>
-      </div>
-      <div class="glass-card steam-item">
-        <h3>A — Arts</h3>
-        <p>Desain estetika maket, visualisasi 3D, dan antarmuka informasi.</p>
-      </div>
-      <div class="glass-card steam-item">
-        <h3>M — Mathematics</h3>
-        <p>Perhitungan volume tampungan, kecepatan kenaikan air, dan skala model.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 1. PEMBATAS GELOMBANG (Taruh tepat di bawah gambar banjir) -->
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
-    <!-- Warna fill harus sama dengan background section bawah (#072540) -->
-    <path fill="#072540" d="M0,40 C360,100 1080,0 1440,60 L1440,100 L0,100 Z"></path>
-  </svg>
-</div>
-
-<!-- 2. SECTION LATAR BELAKANG -->
-<section class="why-section">
-  <div class="container">
-    
-    <!-- Header Judul -->
-    <div class="header-box">
-      <span class="badge">LATAR BELAKANG</span>
-      <h2>Mengapa Proyek Ini Dibuat?</h2>
-      <div class="accent-line"></div>
-      <p class="subtitle">
-        Banjir sering kali datang tanpa peringatan yang akurat, membuat proses evakuasi terlambat dan memicu kerugian besar.
-      </p>
-    </div>
-
-    <!-- 3. KARTU HIASAN (3 Poin Masalah / Statistik) -->
-    <div class="cards-grid">
-      <div class="glass-card">
-        <div class="icon-box">⚠️</div>
-        <h3>Minim Peringatan Dini</h3>
-        <p>Warga sering terlambat mendapatkan informasi kenaikan debit air secara real-time.</p>
-      </div>
-
-      <div class="glass-card">
-        <div class="icon-box">🚤</div>
-        <h3>Koordinasi Evakuasi</h3>
-        <p>Distribusi bantuan dan perahu karet kerap terhambat karena titik lokasi tidak terpetakan jelas.</p>
-      </div>
-
-      <div class="glass-card">
-        <div class="icon-box">📊</div>
-        <h3>Data Terpusat</h3>
-        <p>Dibutuhkan satu platform terpadu untuk memantau ketinggian air dan jalur aman terdekat.</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-  <section class="project-section">
-   <span class="badge">LATAR BELAKANG</span>
-   <h2 class="section-title">Mengapa Proyek Ini Dibuat?</h2>
-   <div class="accent-line"></div>
-  </section>
-
-  <!-- Animasi Gelombang Air di Bagian Bawah -->
-  <div class="wave-container">
-    <svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none">
-      <defs>
-        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
-      </defs>
-      <g class="parallax">
-        <use href="#gentle-wave" x="48" y="0" fill="rgba(56, 189, 248, 0.3)" />
-        <use href="#gentle-wave" x="48" y="3" fill="rgba(14, 165, 233, 0.5)" />
-        <use href="#gentle-wave" x="48" y="7" fill="rgba(2, 132, 199, 0.8)" />
+  <!-- Efek Ombak Banjir Full Lebar Layar di Bagian Bawah -->
+  <div class="full-flood-bottom" aria-hidden="true">
+    <svg class="flood-svg" viewBox="0 24 150 28" preserveAspectRatio="none">
+      <g class="flood-layer flood-back">
+        <use href="#fun-wave" x="48" y="0" fill="rgba(125, 211, 252, 0.35)" />
+      </g>
+      <g class="flood-layer flood-mid">
+        <use href="#fun-wave" x="48" y="3" fill="rgba(56, 189, 248, 0.55)" />
+      </g>
+      <g class="flood-layer flood-front">
+        <use href="#fun-wave" x="48" y="7" fill="rgba(2, 132, 199, 0.9)" />
       </g>
     </svg>
   </div>
